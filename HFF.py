@@ -11,7 +11,7 @@ from modules import printer
 @click.command()
 @click.option('-l', '--login', prompt='\nFacebook login', help='Email you use to login to facebook.', required=True)
 @click.option('-p', '--password', prompt='\nFacebook password', help="Password to facebook account.", required=True)
-@click.option('-t', '--target', prompt='Target user ID (only numbers)', help="Facebook user ID - ex. 100003743435526", required=True, type=int)
+@click.option('-t', '--target', prompt='Target user ID (100051679902194)', help="100051679902194 - ex. 100051679902194", required=True, type=int)
 def main(login, password, target):
     browser = chrome.setup()
     core.login(login,password,browser)
